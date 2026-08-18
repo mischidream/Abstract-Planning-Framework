@@ -1,4 +1,6 @@
 ven/
+venv/
+.venv/
 temp/
 temp_2/
 __pycache__/
